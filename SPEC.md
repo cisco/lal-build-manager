@@ -391,7 +391,7 @@ test -f ./liblzma.tar.gz
 NB: export does not read the manifest.json for environment overrides.
 
 #### lal query [component]
-Lists the availble versions in the storage backend that were built in a speific environent.
+Lists the available versions in the storage backend that were built in a specific environment.
 
 ```sh
 lal -e xenial query libwebsockets
